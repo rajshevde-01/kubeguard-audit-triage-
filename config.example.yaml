@@ -1,0 +1,14 @@
+global:
+  min_risk_threshold: 5
+  output_format: "table"
+
+watched_namespaces:
+  - "kube-system"
+  - "production"
+
+risk_weights:
+  pod_exec: 10
+  secret_access: 8
+  rbac_change: 12
+  anonymous_access: 15
+  configmap_read: 2
